@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline, Internal &amp; External CSS Demonstration</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .internal-panel {
+            background-color: #f0f9ff;
+            border-left: 5px solid #0284c7;
+            padding: 1.25rem;
+            margin: 1rem 0;
+            border-radius: 6px;
+        }
+        #highlight-quote {
+            font-style: italic;
+            letter-spacing: 0.6px;
+            color: #0369a1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Inline CSS -->
+    <h1 style="background-color: #1e293b; color: #ffffff; text-align: center; padding: 20px; text-transform: uppercase; letter-spacing: 1.5px; border-radius: 8px;">
+        CSS3 Styling Methods &amp; Typography
+    </h1>
+
+    <div class="internal-panel">
+        <h2>Internal CSS Demonstration</h2>
+        <p id="highlight-quote">
+            This section is styled via Internal &lt;style&gt; rules using a class selector (<code>.internal-panel</code>) 
+            and an ID selector (<code>#highlight-quote</code>).
+        </p>
+    </div>
+
+    <div class="external-card">
+        <h2>External CSS Demonstration</h2>
+        <p class="typography-demo">
+            This card is styled via an external stylesheet (<strong>styles.css</strong>) demonstrating 
+            relative units (<code>rem</code>, <code>em</code>, <code>%</code>), custom line-height (1.65), 
+            and clean font typography.
+        </p>
+    </div>
+
+    <p style="color: #c8102e; font-weight: bold; text-align: center; margin-top: 22px;">
+        Designed by Rudraksh Bansal (2610990438) — Group CSE (G8) | rudraksh0438.becse26@chitkara.edu.in
+    </p>
+</body>
+</html>

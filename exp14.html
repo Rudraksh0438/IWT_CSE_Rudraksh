@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Square One Campus Cafe - CSS Flexbox Menu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #fffbeb;
+            color: #1f2937;
+        }
+        header {
+            background-color: #b45309;
+            color: #ffffff;
+            text-align: center;
+            padding: 22px 16px;
+        }
+        .menu-grid {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 22px;
+            max-width: 1120px;
+            margin: 30px auto;
+            padding: 0 16px;
+        }
+        .food-card {
+            flex: 1 1 240px;
+            max-width: 265px;
+            background-color: #ffffff;
+            border: 1px solid #fde68a;
+            border-radius: 10px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+        .food-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .food-card h3 {
+            margin: 12px 0 6px;
+            color: #92400e;
+        }
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #15803d;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 14px;
+            background-color: #78350f;
+            color: #fef3c7;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Square One Campus Cafe</h1>
+        <p>Chitkara University Food Court | Responsive Flexbox Menu</p>
+    </header>
+
+    <main class="menu-grid">
+        <div class="food-card">
+            <div>
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Crispy Paneer Burger">
+                <h3>Crispy Paneer Burger</h3>
+                <p>Toasted brioche bun layered with grilled cottage cheese and mint mayo.</p>
+            </div>
+            <div class="price">&#8377;110</div>
+        </div>
+
+        <div class="food-card">
+            <div>
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Farmhouse Cheese Pizza">
+                <h3>Farmhouse Cheese Pizza</h3>
+                <p>Thin-crust pizza topped with bell peppers, olives, and mozzarella.</p>
+            </div>
+            <div class="price">&#8377;240</div>
+        </div>
+
+        <div class="food-card">
+            <div>
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500" alt="Creamy Alfredo Pasta">
+                <h3>Creamy Alfredo Pasta</h3>
+                <p>Penne pasta tossed in rich garlic parmesan cream sauce with herbs.</p>
+            </div>
+            <div class="price">&#8377;160</div>
+        </div>
+
+        <div class="food-card">
+            <div>
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500" alt="Hazelnut Cold Coffee">
+                <h3>Hazelnut Cold Coffee</h3>
+                <p>Chilled espresso blended with vanilla ice cream and roasted hazelnut.</p>
+            </div>
+            <div class="price">&#8377;95</div>
+        </div>
+    </main>
+
+    <footer>
+        Curated by Rudraksh Bansal (2610990438) | Group: CSE (G8)
+    </footer>
+</body>
+</html>

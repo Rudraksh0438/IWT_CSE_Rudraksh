@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-Classes &amp; Pseudo-Elements</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f1f5f9;
+            padding: 32px 16px;
+            margin: 0;
+            color: #1e293b;
+        }
+        .card {
+            max-width: 740px;
+            margin: auto;
+            background-color: #ffffff;
+            padding: 28px;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Pseudo-elements ::before and ::after */
+        h1::before {
+            content: "⚡ ";
+            color: #eab308;
+        }
+        h1::after {
+            content: " LIVE";
+            font-size: 12px;
+            background-color: #dc2626;
+            color: #ffffff;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+        blockquote {
+            background-color: #f8fafc;
+            padding: 14px 20px;
+            border-left: 4px solid #c8102e;
+            font-style: italic;
+            margin: 18px 0;
+        }
+        blockquote::before {
+            content: "“";
+            font-size: 26px;
+            color: #c8102e;
+            font-weight: bold;
+        }
+        blockquote::after {
+            content: "”";
+            font-size: 26px;
+            color: #c8102e;
+            font-weight: bold;
+        }
+        .ext-link::after {
+            content: " ↗ (Opens in New Tab)";
+            font-size: 12px;
+            color: #2563eb;
+            font-weight: 600;
+        }
+
+        /* Pseudo-classes :nth-child, :hover, :focus */
+        ul {
+            padding-left: 0;
+            list-style: none;
+        }
+        ul li {
+            padding: 10px 14px;
+            border-radius: 5px;
+            transition: background-color 0.2s ease;
+        }
+        ul li:nth-child(odd) {
+            background-color: #f8fafc;
+        }
+        ul li:hover {
+            background-color: #fee2e2;
+            color: #991b1b;
+            font-weight: 600;
+        }
+        input {
+            padding: 9px 12px;
+            border: 1px solid #94a3b8;
+            border-radius: 5px;
+            width: 280px;
+            margin-top: 8px;
+        }
+        input:focus {
+            background-color: #fef9c3;
+            border: 2px solid #ca8a04;
+            outline: none;
+        }
+        .student-tag {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Tech Workshop Portal</h1>
+        <blockquote>CSS pseudo-elements insert decorative icons, badges, and quotes without modifying HTML structure.</blockquote>
+        <ul>
+            <li>Track 1: Semantic HTML5 Landmarks</li>
+            <li>Track 2: Structural &amp; Interactive Pseudo-Classes</li>
+            <li>Track 3: Generated Content with ::before &amp; ::after</li>
+        </ul>
+        <p><a class="ext-link" href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN CSS Reference</a></p>
+        <input type="text" placeholder="Click input to test :focus state">
+        <p class="student-tag">Student: Rudraksh Bansal (2610990438) | Group: CSE (G8)</p>
+    </div>
+</body>
+</html>

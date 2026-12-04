@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Campus Chronicle - Responsive News Portal</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        html {
+            font-size: 16px;
+        }
+        body {
+            margin: 0;
+            font-family: Georgia, 'Times New Roman', serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        header {
+            background-color: #0f172a;
+            color: #ffffff;
+            text-align: center;
+            padding: 3vh 4vw;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            margin: 0 0 0.4rem;
+            letter-spacing: 1px;
+        }
+        header p {
+            font-size: 0.95rem;
+            color: #cbd5e1;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .news-wrapper {
+            width: 92vw;
+            max-width: 1200px;
+            margin: 3vh auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+        /* Desktop Default (> 992px): 3 Columns */
+        .news-card {
+            background-color: #ffffff;
+            width: calc(33.333% - 1rem);
+            padding: 1.25rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+        .news-card img {
+            width: 100%;
+            height: 185px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .news-card h2 {
+            font-size: 1.25rem;
+            color: #b91c1c;
+            margin: 0.8rem 0 0.5rem;
+        }
+        .news-card p {
+            font-size: 0.95rem;
+            line-height: 1.55;
+            font-family: Arial, sans-serif;
+            color: #334155;
+        }
+        footer {
+            background-color: #1e293b;
+            color: #f8fafc;
+            text-align: center;
+            padding: 2vh 4vw;
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+        }
+
+        /* Tablet Breakpoint (<= 992px): 2 Columns */
+        @media (max-width: 992px) {
+            .news-card {
+                width: calc(50% - 0.75rem);
+            }
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+
+        /* Mobile Breakpoint (<= 600px): 1 Column */
+        @media (max-width: 600px) {
+            .news-card {
+                width: 100%;
+            }
+            header h1 {
+                font-size: 1.45rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>THE CAMPUS CHRONICLE</h1>
+        <p>Responsive Multi-Device Edition (Desktop / Tablet / Mobile)</p>
+    </header>
+
+    <main class="news-wrapper">
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500" alt="AI Semiconductors">
+            <h2>Next-Gen Neural Processors Set Speed Records</h2>
+            <p>Researchers unveil ultra-low-power AI hardware optimized for edge computing workloads and real-time inference.</p>
+        </article>
+
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500" alt="Chitkara Campus">
+            <h2>Chitkara CSE Innovators Win National Hackathon</h2>
+            <p>First-year engineering students earn top honors for building accessible, high-performance web applications.</p>
+        </article>
+
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500" alt="Sports Championship">
+            <h2>Inter-University Athletics Meet Begins Next Week</h2>
+            <p>Over 40 universities gather in Punjab for track, cricket, and basketball championships.</p>
+        </article>
+    </main>
+
+    <footer>
+        &copy; 2026 The Campus Chronicle | Edited by Rudraksh Bansal (2610990438) - Group CSE (G8)
+    </footer>
+</body>
+</html>

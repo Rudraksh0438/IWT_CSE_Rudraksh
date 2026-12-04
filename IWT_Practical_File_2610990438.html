@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IWT Practical File (26CSE0106) - Rudraksh Bansal (2610990438)</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 18mm 15mm;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            color: #111827;
+            line-height: 1.5;
+            margin: 0;
+            padding: 0;
+            background: #ffffff;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+        /* Front Cover Page */
+        .cover-page {
+            border: 3px double #991b1b;
+            padding: 36px 28px;
+            text-align: center;
+            min-height: 94vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .uni-title {
+            font-size: 26px;
+            font-weight: bold;
+            color: #991b1b;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+        .dept-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1e293b;
+        }
+        .file-heading {
+            font-size: 28px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-top: 2px solid #111827;
+            border-bottom: 2px solid #111827;
+            padding: 14px 0;
+            margin: 24px 0;
+            color: #0f172a;
+        }
+        .sub-code {
+            font-size: 18px;
+            font-weight: bold;
+            color: #991b1b;
+        }
+        .details-grid {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            text-align: left;
+            font-size: 15px;
+        }
+        .details-grid td {
+            border: 1px solid #334155;
+            padding: 10px 14px;
+        }
+        .details-grid th {
+            border: 1px solid #334155;
+            padding: 10px 14px;
+            background-color: #f8fafc;
+            width: 48%;
+        }
+
+        /* Index Table */
+        h2.section-banner {
+            text-align: center;
+            background-color: #991b1b;
+            color: #ffffff;
+            padding: 8px;
+            font-size: 18px;
+            letter-spacing: 0.5px;
+            margin-top: 0;
+        }
+        table.index-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12.5px;
+        }
+        table.index-table th, table.index-table td {
+            border: 1px solid #1f2937;
+            padding: 5px 8px;
+        }
+        table.index-table th {
+            background-color: #f1f5f9;
+            text-align: center;
+        }
+
+        /* Individual Experiment Blocks */
+        .exp-header {
+            border-bottom: 2px solid #991b1b;
+            padding-bottom: 4px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+        .exp-header h3 {
+            margin: 0;
+            font-size: 18px;
+            color: #991b1b;
+        }
+        .exp-meta {
+            font-size: 13px;
+            font-weight: bold;
+            color: #334155;
+        }
+        .label-title {
+            font-weight: bold;
+            color: #0f172a;
+            margin-top: 10px;
+            margin-bottom: 4px;
+            font-size: 14.5px;
+        }
+        p.theory-text {
+            margin: 0 0 8px 0;
+            font-size: 14px;
+            text-align: justify;
+        }
+        pre.code-block {
+            background-color: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-left: 4px solid #991b1b;
+            padding: 8px 10px;
+            font-family: Consolas, 'Courier New', monospace;
+            font-size: 10.5px;
+            line-height: 1.35;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            margin: 4px 0 10px 0;
+        }
+        .output-box {
+            border: 1px solid #64748b;
+            padding: 8px;
+            text-align: center;
+            background-color: #ffffff;
+            margin-top: 6px;
+        }
+        .output-box img {
+            max-width: 100%;
+            max-height: 360px;
+            border: 1px solid #cbd5e1;
+            display: block;
+            margin: 6px auto;
+        }
+        .caption {
+            font-size: 12px;
+            font-style: italic;
+            color: #475569;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ==================== FRONT COVER PAGE ==================== -->
+<div class="cover-page">
+    <div>
+        <div class="uni-title">CHITKARA UNIVERSITY, PUNJAB</div>
+        <div class="dept-title">Chitkara University Institute of Engineering &amp; Technology (CUIET)</div>
+        <div class="dept-title">Department of Computer Science &amp; Engineering</div>
+    </div>
+
+    <div>
+        <div class="file-heading">PRACTICAL LAB FILE</div>
+        <div class="sub-code">Subject: Introduction to Web Technologies (26CSE0106)</div>
+        <p style="font-size: 15px; margin-top: 8px;">Bachelor of Engineering (B.E.) — Computer Science &amp; Engineering (1st Year)</p>
+        <p style="font-size: 14px; color: #475569;">Academic Session: 2026–2027 | Batch: 2026 (Cluster: i-Alpha)</p>
+    </div>
+
+    <table class="details-grid">
+        <tr>
+            <th>Submitted By:</th>
+            <th>Submitted To:</th>
+        </tr>
+        <tr>
+            <td>
+                <strong>Name:</strong> Rudraksh Bansal<br>
+                <strong>Roll Number:</strong> 2610990438<br>
+                <strong>Group / Batch:</strong> CSE (G8)<br>
+                <strong>Email:</strong> rudraksh0438.becse26@chitkara.edu.in
+            </td>
+            <td>
+                <strong>Faculty Name:</strong> Dr. Vikas Lamba<br>
+                <strong>Designation:</strong> Professor / Faculty Coordinator<br>
+                <strong>Department:</strong> Computer Science &amp; Engineering<br>
+                <strong>Signature:</strong> ________________________
+            </td>
+        </tr>
+    </table>
+</div>
+
+<!-- ==================== INDEX PAGE ==================== -->
+<div class="page-break">
+    <h2 class="section-banner">INDEX — LIST OF PRACTICAL EXPERIMENTS (26CSE0106)</h2>
+    <table class="index-table">
+        <thead>
+            <tr>
+                <th style="width: 8%;">Exp.</th>
+                <th style="width: 72%;">Aim / Title of the Experiment</th>
+                <th style="width: 10%;">Status</th>
+                <th style="width: 10%;">Sign</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td align="center">1</td><td>Inspect client-server architecture, DNS lookup, and HTTP request/response headers using Browser DevTools.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">2</td><td>Create a personal profile webpage using HTML5 document structure, headings, text formatting, and hyperlinks.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">3</td><td>Design a college department page using semantic HTML5 elements (&lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;footer&gt;).</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">4</td><td>Develop a course information webpage using ordered lists, nested unordered lists, tables, and internal anchors.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">5</td><td>Create a college fest webpage integrating semantic &lt;figure&gt; images, HTML5 &lt;audio&gt;, and &lt;video&gt; elements.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">6</td><td>Build a student registration portal form with text, password, radio, checkbox, dropdown, textarea, and buttons.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">7</td><td>Enhance the student registration form with HTML5 constraint validation attributes (required, pattern, min, max).</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">8</td><td>Prepare an online course webpage using SEO meta tags, Open Graph tags, favicon, and semantic headings.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">9</td><td>Design a student portal applying UI/UX principles: consistent navigation, structured cards, tables, and alerts.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">10</td><td>Upgrade the portal with WCAG 2.1 AA accessibility: skip links, ARIA landmarks, alt text, and focus states.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">11</td><td>Style a webpage using inline, internal, and external CSS demonstrating selectors, relative units, and typography.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">12</td><td>Build a student profile demonstrating element, class, ID, and attribute selectors with specificity and inheritance.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">13</td><td>Design a product card layout using CSS Box Model properties (margin, padding, border, width, height, box-sizing).</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">14</td><td>Develop a responsive food menu catalogue using CSS Flexbox alignment, wrapping, direction, and sizing.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">15</td><td>Create a responsive multi-device news portal using viewport units, relative units, and @media queries.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">16</td><td>Develop a webpage utilizing structural/interactive pseudo-classes and ::before / ::after pseudo-elements.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">17</td><td>Build an interactive showcase using CSS3 2D transforms, transitions, and @keyframes animations.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">18</td><td>Develop a responsive multi-column layout using the Bootstrap 5 12-column Grid System and utility classes.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">19</td><td>Build a student portal interface using Bootstrap Navbar, responsive collapse menu, cards, forms, and buttons.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">20</td><td>Debug layout alignment, broken links, and HTML/CSS errors using Chrome DevTools and W3C validation.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">21</td><td>Optimize a media-heavy event webpage (WebP images, zero-CLS sizing, lazy loading, minified CSS) for speed.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">22</td><td>Configure a GitHub repository and deploy a tested, HTTPS-enabled static website on GitHub Pages.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">23</td><td>Create a 5-page static website with consistent header/footer, semantic layout, responsive CSS, and SEO.</td><td align="center">Done</td><td></td></tr>
+            <tr><td align="center">24</td><td>Design, build, and deploy a responsive, accessible, SEO-friendly personal portfolio using HTML5, CSS3 &amp; Bootstrap 5.</td><td align="center">Done</td><td></td></tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- ==================== EXPERIMENTS 1 TO 24 ==================== -->
+
+<!-- EXP 1 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 1</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To inspect client-server architecture, URL structure, and HTTP request/response headers using Browser Developer Tools.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">The World Wide Web operates on a client-server architecture where a web browser (client) sends an HTTP/HTTPS request to a web server identified via DNS resolution, and the server responds with status codes (such as <code>200 OK</code>), response headers, and HTML payload. Chrome Developer Tools (Network tab) allows real-time inspection of these request/response headers.</p>
+    <div class="label-title">Source Code (exp1.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Experiment 1 - Client-Server &amp; HTTP Inspection&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Client&amp;ndash;Server Architecture &amp;amp; HTTP Inspection&lt;/h1&gt;
+    &lt;p&gt;&lt;strong&gt;Student:&lt;/strong&gt; Rudraksh Bansal | &lt;strong&gt;Roll No:&lt;/strong&gt; 2610990438 | &lt;strong&gt;Group:&lt;/strong&gt; CSE (G8)&lt;/p&gt;
+    &lt;hr&gt;
+    &lt;h2&gt;How to Capture Screenshot:&lt;/h2&gt;
+    &lt;ol&gt;
+        &lt;li&gt;Open this page in Chrome using VS Code Live Server.&lt;/li&gt;
+        &lt;li&gt;Press &lt;strong&gt;F12&lt;/strong&gt; to open Chrome Developer Tools.&lt;/li&gt;
+        &lt;li&gt;Click on the &lt;strong&gt;Network&lt;/strong&gt; tab and press &lt;strong&gt;Ctrl + R&lt;/strong&gt; to reload.&lt;/li&gt;
+        &lt;li&gt;Inspect Request URL, Request Method: GET, and Status Code: 200 OK.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 164840.png" alt="Experiment 1 Output">
+        <div class="caption">Fig 1: Client-Server Architecture &amp; HTTP Inspection Output (exp1.html)</div>
+    </div>
+</div>
+
+<!-- EXP 2 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 2</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To create a personal profile webpage using basic HTML5 document structure, headings, paragraphs, text formatting tags, and hyperlinks.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">HTML5 defines standard document structure via <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code>. Semantic text elements like <code>&lt;strong&gt;</code>, <code>&lt;mark&gt;</code>, <code>&lt;sup&gt;</code>, <code>&lt;sub&gt;</code>, and anchor links (<code>&lt;a href="..."&gt;</code>) establish readable content hierarchy and navigation.</p>
+    <div class="label-title">Source Code (exp2.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Rudraksh Bansal | Personal Profile&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Rudraksh Bansal&lt;/h1&gt;
+    &lt;p&gt;&lt;em&gt;B.E. Computer Science &amp;amp; Engineering (1st Year) | Chitkara University, Punjab&lt;/em&gt;&lt;/p&gt;
+    &lt;hr&gt;
+    &lt;h2&gt;About Me&lt;/h2&gt;
+    &lt;p&gt;Hello! I am &lt;strong&gt;Rudraksh Bansal&lt;/strong&gt;, Roll No. &lt;mark&gt;2610990438&lt;/mark&gt;, from Group &lt;strong&gt;CSE (G8)&lt;/strong&gt;.&lt;/p&gt;
+    &lt;h2&gt;Interests &amp;amp; Goals&lt;/h2&gt;
+    &lt;p&gt;Motto: Hard Work&lt;sup&gt;2&lt;/sup&gt; + Consistency&lt;sub&gt;daily&lt;/sub&gt; = Success.&lt;/p&gt;
+    &lt;h2&gt;Useful Links &amp;amp; Contact&lt;/h2&gt;
+    &lt;p&gt;Official Portal: &lt;a href="https://www.chitkara.edu.in" target="_blank"&gt;Chitkara University&lt;/a&gt;&lt;br&gt;
+       Email Me: &lt;a href="mailto:rudraksh0438.becse26@chitkara.edu.in"&gt;rudraksh0438.becse26@chitkara.edu.in&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 165103.png" alt="Experiment 2 Output">
+        <div class="caption">Fig 2: Personal Profile Webpage Output (exp2.html)</div>
+    </div>
+</div>
+
+<!-- EXP 3 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 3</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To structure a college department webpage using semantic HTML5 elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, and <code>&lt;footer&gt;</code>.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Semantic HTML5 elements replace generic <code>&lt;div&gt;</code> containers with meaningful structural landmarks that improve search engine indexing, code maintainability, and screen-reader navigation.</p>
+    <div class="label-title">Source Code (exp3.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Department of CSE - Chitkara University&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Chitkara University Institute of Engineering &amp;amp; Technology&lt;/h1&gt;
+        &lt;p&gt;Department of Computer Science &amp;amp; Engineering (CUIET)&lt;/p&gt;
+        &lt;nav&gt;&lt;a href="#overview"&gt;Overview&lt;/a&gt; | &lt;a href="#programs"&gt;Academic Programmes&lt;/a&gt; | &lt;a href="#labs"&gt;Research Labs&lt;/a&gt;&lt;/nav&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+        &lt;section id="overview"&gt;&lt;h2&gt;Department Overview&lt;/h2&gt;&lt;p&gt;Empowers students in algorithms, web technologies, and AI.&lt;/p&gt;&lt;/section&gt;
+        &lt;section id="programs"&gt;&lt;h2&gt;Undergraduate &amp;amp; Postgraduate Programmes&lt;/h2&gt;&lt;article&gt;&lt;h3&gt;B.E. in Computer Science &amp;amp; Engineering&lt;/h3&gt;&lt;/article&gt;&lt;/section&gt;
+        &lt;aside&gt;&lt;h3&gt;Latest Department Announcements&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;CodeFiesta 2026 Hackathon&lt;/li&gt;&lt;li&gt;IWT (26CSE0106) Practical File Submission&lt;/li&gt;&lt;/ul&gt;&lt;/aside&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;&lt;p&gt;&amp;copy; 2026 Department of CSE, Chitkara University | Compiled by Rudraksh Bansal (2610990438)&lt;/p&gt;&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 165314.png" alt="Experiment 3 Output">
+        <div class="caption">Fig 3: Semantic College Department Webpage (exp3.html)</div>
+    </div>
+</div>
+
+<!-- EXP 4 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 4</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To design a course information webpage using ordered lists, nested unordered lists, structured tables, and internal/external hyperlinks.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">HTML lists (<code>&lt;ol&gt;</code>, <code>&lt;ul&gt;</code>) organize hierarchical syllabus modules and learning outcomes, while semantic tables (<code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>) present tabular schedules cleanly.</p>
+    <div class="label-title">Source Code (exp4.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;26CSE0106 - Course Information&lt;/title&gt;
+&lt;/head&gt;
+&lt;body id="top"&gt;
+    &lt;h1&gt;Introduction to Web Technologies (26CSE0106)&lt;/h1&gt;
+    &lt;p&gt;B.E. CSE | Semester 1 | Group: CSE (G8) | Student: Rudraksh Bansal (2610990438)&lt;/p&gt;
+    &lt;h2&gt;Course Outcomes (Ordered List)&lt;/h2&gt;
+    &lt;ol&gt;&lt;li&gt;Explain Internet architecture and HTTP lifecycle.&lt;/li&gt;&lt;li&gt;Construct semantic HTML5 webpages.&lt;/li&gt;&lt;/ol&gt;
+    &lt;h2&gt;Semester 1 Lab &amp;amp; Theory Schedule&lt;/h2&gt;
+    &lt;table border="1" cellpadding="8"&gt;
+        &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Day&lt;/th&gt;&lt;th&gt;09:00 - 10:00&lt;/th&gt;&lt;th&gt;10:00 - 11:00&lt;/th&gt;&lt;th&gt;11:00 - 01:00&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+        &lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Monday&lt;/td&gt;&lt;td&gt;IWT Theory (26CSE0106)&lt;/td&gt;&lt;td&gt;Engineering Mathematics&lt;/td&gt;&lt;td&gt;IWT Practical Lab (G8)&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;
+    &lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 165410.png" alt="Experiment 4 Output">
+        <div class="caption">Fig 4: Course Lists, Nested Structure &amp; Timetable Output (exp4.html)</div>
+    </div>
+</div>
+
+<!-- EXP 5 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 5</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To develop a college fest webpage integrating semantic images (<code>&lt;figure&gt;</code> &amp; <code>&lt;figcaption&gt;</code>), native HTML5 <code>&lt;audio&gt;</code>, and <code>&lt;video&gt;</code> elements.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">HTML5 natively supports multimedia playback without external browser plugins via <code>&lt;audio controls&gt;</code> and <code>&lt;video controls&gt;</code> tags with fallback text for unsupported browsers.</p>
+    <div class="label-title">Source Code (exp5.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;EXPLORE 2026 - Chitkara Tech &amp; Cultural Fest&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;EXPLORE 2026: Annual Tech &amp;amp; Cultural Festival&lt;/h1&gt;
+    &lt;figure&gt;
+        &lt;img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600" alt="Tech Symposium Keynote" width="380"&gt;
+        &lt;figcaption&gt;Fig 1. Inaugural Tech Symposium Keynote at Chitkara Auditorium&lt;/figcaption&gt;
+    &lt;/figure&gt;
+    &lt;h2&gt;Official Fest Theme Audio&lt;/h2&gt;
+    &lt;audio controls&gt;&lt;source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg"&gt;&lt;/audio&gt;
+    &lt;h2&gt;Official Event Aftermovie&lt;/h2&gt;
+    &lt;video width="380" controls&gt;&lt;source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"&gt;&lt;/video&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 165644.jpg" alt="Experiment 5 Output">
+        <div class="caption">Fig 5: Multimedia Integration (Figure, Audio &amp; Video) Output (exp5.html)</div>
+    </div>
+</div>
+
+<!-- EXP 6 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 6</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To create a student registration portal form using text inputs, password fields, radio buttons, checkboxes, select dropdowns, textarea, and action buttons.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">HTML forms collect structured user input using <code>&lt;form&gt;</code>, <code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>, and accessible <code>&lt;label&gt;</code> bindings paired with input controls.</p>
+    <div class="label-title">Source Code (exp6.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Chitkara University - Student Registration Portal&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Chitkara University Student Registration Portal&lt;/h1&gt;
+    &lt;form&gt;
+        &lt;fieldset&gt;
+            &lt;legend&gt;&lt;strong&gt;1. Student Identity &amp;amp; Account Credentials&lt;/strong&gt;&lt;/legend&gt;
+            &lt;label&gt;Full Name:&lt;/label&gt;&lt;br&gt;&lt;input type="text" value="Rudraksh Bansal"&gt;&lt;br&gt;&lt;br&gt;
+            &lt;label&gt;University Roll Number:&lt;/label&gt;&lt;br&gt;&lt;input type="text" value="2610990438"&gt;&lt;br&gt;&lt;br&gt;
+            &lt;label&gt;Institutional Email:&lt;/label&gt;&lt;br&gt;&lt;input type="email" value="rudraksh0438.becse26@chitkara.edu.in"&gt;&lt;br&gt;&lt;br&gt;
+            &lt;label&gt;Create ERP Password:&lt;/label&gt;&lt;br&gt;&lt;input type="password" placeholder="Enter strong password"&gt;&lt;br&gt;&lt;br&gt;
+            &lt;label&gt;Gender:&lt;/label&gt;&lt;br&gt;&lt;input type="radio" name="g" checked&gt; Male &lt;input type="radio" name="g"&gt; Female
+        &lt;/fieldset&gt;&lt;br&gt;
+        &lt;button type="submit"&gt;Register Student&lt;/button&gt; &lt;button type="reset"&gt;Reset Form&lt;/button&gt;
+    &lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 165815.png" alt="Experiment 6 Output">
+        <div class="caption">Fig 6: HTML5 Student Registration Portal Form (exp6.html)</div>
+    </div>
+</div>
+
+<!-- EXP 7 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 7</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To enhance the student registration form with native HTML5 client-side constraint validation attributes (<code>required</code>, <code>pattern</code>, <code>min</code>, <code>max</code>, <code>minlength</code>, <code>type="email"</code>, <code>type="url"</code>).</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">HTML5 Constraint Validation enforces data integrity directly in the browser before form submission using regular expressions (<code>pattern="[0-9]{10}"</code>) and numeric/date range bounds.</p>
+    <div class="label-title">Source Code (exp7.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;HTML5 Validated Registration Form&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Student Registration Portal (HTML5 Validation)&lt;/h1&gt;
+    &lt;form&gt;
+        &lt;fieldset&gt;
+            &lt;legend&gt;&lt;strong&gt;Verified Student Onboarding&lt;/strong&gt;&lt;/legend&gt;
+            Full Name: &lt;input type="text" pattern="[A-Za-z ]{3,40}" required placeholder="Rudraksh Bansal"&gt;&lt;br&gt;&lt;br&gt;
+            University Roll No.: &lt;input type="text" pattern="[0-9]{10}" required placeholder="2610990438"&gt;&lt;br&gt;&lt;br&gt;
+            Institutional Email: &lt;input type="email" required placeholder="rudraksh0438.becse26@chitkara.edu.in"&gt;&lt;br&gt;&lt;br&gt;
+            Password: &lt;input type="password" minlength="8" maxlength="20" required&gt;&lt;br&gt;&lt;br&gt;
+            12th Grade Percentage: &lt;input type="number" min="50" max="100" step="0.01" required&gt;&lt;br&gt;&lt;br&gt;
+            &lt;button type="submit"&gt;Validate &amp;amp; Submit&lt;/button&gt;
+        &lt;/fieldset&gt;
+    &lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 170109.png" alt="Experiment 7 Output">
+        <div class="caption">Fig 7: HTML5 Constraint-Validated Form Output (exp7.html)</div>
+    </div>
+</div>
+
+<!-- EXP 8 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 8</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To prepare an online course webpage using SEO metadata tags, Open Graph social tags, canonical link, favicon, and semantic heading hierarchy.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Search Engine Optimization (SEO) relies on descriptive <code>&lt;title&gt;</code>, <code>&lt;meta name="description"&gt;</code>, Open Graph (<code>og:title</code>, <code>og:description</code>) properties, and logical <code>&lt;h1&gt;</code>–<code>&lt;h3&gt;</code> heading hierarchy.</p>
+    <div class="label-title">Source Code (exp8.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Introduction to Web Technologies (26CSE0106) | Chitkara University&lt;/title&gt;
+    &lt;meta name="description" content="Official syllabus and modules for 26CSE0106 at Chitkara University."&gt;
+    &lt;meta name="keywords" content="26CSE0106, Web Technologies, HTML5, CSS3, Bootstrap, Chitkara University"&gt;
+    &lt;meta property="og:title" content="Introduction to Web Technologies (26CSE0106)"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;Introduction to Web Technologies (26CSE0106)&lt;/h1&gt;&lt;/header&gt;
+    &lt;main&gt;
+        &lt;h2&gt;Core Learning Pillars&lt;/h2&gt;
+        &lt;h3&gt;1. Semantic HTML5 &amp;amp; Technical SEO&lt;/h3&gt;
+        &lt;h3&gt;2. Responsive CSS3 &amp;amp; Flexbox&lt;/h3&gt;
+        &lt;h3&gt;3. Bootstrap 5 &amp;amp; Deployment&lt;/h3&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;Student Coordinator: Rudraksh Bansal (2610990438)&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 170159.png" alt="Experiment 8 Output">
+        <div class="caption">Fig 8: SEO-Structured Online Course Webpage (exp8.html)</div>
+    </div>
+</div>
+
+<!-- EXP 9 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 9</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To design a student portal webpage applying core UI/UX principles: visual hierarchy, consistent navigation, structured cards, readable tables, and interactive feedback alerts.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Effective User Interface (UI) and User Experience (UX) design relies on clear visual grouping (card containers), high-contrast primary actions, clear status banners, and predictable navigation.</p>
+    <div class="label-title">Source Code (exp9.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;ChalkERP Student Portal | Chitkara University&lt;/title&gt;
+    &lt;style&gt;
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #f1f5f9; }
+        header { background: #c8102e; color: #fff; padding: 20px 32px; }
+        nav { background: #0f172a; padding: 12px 32px; }
+        nav a { color: #fff; text-decoration: none; margin-right: 20px; font-weight: 600; }
+        .card { background: #fff; max-width: 820px; margin: 18px auto; padding: 22px; border-radius: 8px; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;Chitkara University Student Portal&lt;/h1&gt;&lt;p&gt;Welcome, Rudraksh Bansal | Roll No: 2610990438 | Group: CSE (G8)&lt;/p&gt;&lt;/header&gt;
+    &lt;nav&gt;&lt;a href="#profile"&gt;Academic Profile&lt;/a&gt;&lt;a href="#attendance"&gt;Attendance&lt;/a&gt;&lt;a href="#helpdesk"&gt;Student Helpdesk&lt;/a&gt;&lt;/nav&gt;
+    &lt;div class="card"&gt;&lt;h2&gt;Student Profile Summary&lt;/h2&gt;&lt;p&gt;Programme: B.E. Computer Science &amp;amp; Engineering&lt;/p&gt;&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 170413.png" alt="Experiment 9 Output">
+        <div class="caption">Fig 9: UI/UX Student Portal Dashboard Output (exp9.html)</div>
+    </div>
+</div>
+
+<!-- EXP 10 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 10</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To upgrade the student portal with WCAG 2.1 AA accessibility features including keyboard skip links, ARIA roles/labels, descriptive image alt text, explicit form labels, and visible keyboard focus states.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Web Content Accessibility Guidelines (WCAG 2.1) ensure web content is perceivable, operable, understandable, and robust for assistive technologies through ARIA landmarks (<code>role="banner"</code>, <code>aria-labelledby</code>) and keyboard focus indicators.</p>
+    <div class="label-title">Source Code (exp10.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;WCAG 2.1 AA Accessible Student Portal&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;a href="#main-content" class="skip-link"&gt;Skip to Main Content&lt;/a&gt;
+    &lt;header role="banner"&gt;
+        &lt;h1&gt;Chitkara University Accessible Student Portal&lt;/h1&gt;
+        &lt;img src="https://images.unsplash.com/photo-1562774053-701939374585?w=500" alt="Chitkara University Campus Block"&gt;
+    &lt;/header&gt;
+    &lt;main id="main-content"&gt;
+        &lt;section aria-labelledby="id-head"&gt;&lt;h2 id="id-head"&gt;Student Identity&lt;/h2&gt;&lt;p&gt;Name: Rudraksh Bansal | Roll No: 2610990438&lt;/p&gt;&lt;/section&gt;
+    &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 170510.jpg" alt="Experiment 10 Output Part 1">
+        <img src="Screenshot 2026-12-03 170526.png" alt="Experiment 10 Output Part 2">
+        <div class="caption">Fig 10 (a &amp; b): WCAG 2.1 AA Accessible Portal &amp; Accessible Form Output (exp10.html)</div>
+    </div>
+</div>
+
+<!-- EXP 11 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 11</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To style a webpage using inline, internal, and external CSS demonstrating CSS selectors, color formats, relative units (<code>rem</code>, <code>em</code>, <code>%</code>), and typography properties.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">CSS3 separates presentation from HTML structure across three cascade layers: inline <code>style</code> attributes, internal <code>&lt;style&gt;</code> blocks, and external <code>.css</code> stylesheets linked via <code>&lt;link rel="stylesheet"&gt;</code>.</p>
+    <div class="label-title">Source Code (exp11.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Inline, Internal &amp; External CSS Demo&lt;/title&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+    &lt;style&gt;
+        .internal-panel { background-color: #f0f9ff; border-left: 5px solid #0284c7; padding: 1.25rem; }
+        #highlight-quote { font-style: italic; color: #0369a1; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header style="background-color:#1e293b; color:#fff; text-align:center; padding:1.5rem;"&gt;
+        &lt;h1&gt;CSS3 STYLING METHODS &amp;amp; TYPOGRAPHY&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;section class="internal-panel"&gt;&lt;h2&gt;Internal CSS Demonstration&lt;/h2&gt;&lt;p id="highlight-quote"&gt;Styled via Internal rules.&lt;/p&gt;&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 170616.png" alt="Experiment 11 Output">
+        <div class="caption">Fig 11: Inline, Internal &amp; External CSS Styling Output (exp11.html)</div>
+    </div>
+</div>
+
+<!-- EXP 12 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 12</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To build a student profile demonstrating element, class, ID, attribute, and descendant selectors alongside CSS specificity and inheritance rules.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">CSS specificity resolves conflicting rules using weight hierarchy: Inline (1000) &gt; ID (100) &gt; Class/Attribute/Pseudo-class (10) &gt; Element (1), while inherited properties like <code>font-family</code> cascade from parent to child.</p>
+    <div class="label-title">Source Code (exp12.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;CSS Selectors, Specificity &amp; Inheritance&lt;/title&gt;
+    &lt;style&gt;
+        body { font-family: 'Segoe UI', sans-serif; background: #f1f5f9; }
+        #student-name { color: #c8102e; }
+        .roll-badge { color: #1d4ed8; font-weight: bold; }
+        a[target="_blank"] { color: #047857; font-weight: bold; }
+        input[type="email"] { border: 2px solid #6366f1; padding: 8px; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1 id="student-name"&gt;Rudraksh Bansal&lt;/h1&gt;
+    &lt;p class="roll-badge"&gt;Roll No: 2610990438 | Batch: 2026 | Group: CSE (G8)&lt;/p&gt;
+    &lt;input type="email" value="rudraksh0438.becse26@chitkara.edu.in" readonly&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 170648.png" alt="Experiment 12 Output">
+        <div class="caption">Fig 12: CSS Selectors, Specificity &amp; Inheritance Output (exp12.html)</div>
+    </div>
+</div>
+
+<!-- EXP 13 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 13</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To design a product card layout using CSS Box Model properties: <code>margin</code>, <code>padding</code>, <code>border</code>, <code>background</code>, <code>width</code>, <code>height</code>, and <code>box-sizing: border-box</code>.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Every HTML element renders as a rectangular box comprising content, padding, border, and margin. Setting <code>box-sizing: border-box</code> includes padding and border inside the declared width and height.</p>
+    <div class="label-title">Source Code (exp13.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;CSS Box Model &amp; Product Card Layout&lt;/title&gt;
+    &lt;style&gt;
+        * { box-sizing: border-box; }
+        .product-card { width: 350px; background: #fff; border: 2px solid #cbd5e1; border-radius: 12px; padding: 20px; margin: 20px auto; }
+        .price-box { background: #f8fafc; border: 1px dashed #94a3b8; padding: 10px; margin: 14px 0; font-weight: bold; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="product-card"&gt;
+        &lt;h2&gt;ASUS Creator Laptop (1TB)&lt;/h2&gt;
+        &lt;div class="price-box"&gt;Price: &amp;#8377;68,990&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 170738.jpg" alt="Experiment 13 Output">
+        <div class="caption">Fig 13: CSS Box Model Product Card Layout (exp13.html)</div>
+    </div>
+</div>
+
+<!-- EXP 14 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 14</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To develop a responsive food menu catalogue using CSS Flexbox properties for alignment, spacing, direction, wrapping, and flexible sizing.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">CSS Flexbox (<code>display: flex</code>) provides one-dimensional layout control using <code>flex-wrap: wrap</code>, <code>justify-content</code>, <code>align-items</code>, and <code>flex: 1 1 240px</code> for responsive card wrapping.</p>
+    <div class="label-title">Source Code (exp14.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Square One Campus Cafe - CSS Flexbox Menu&lt;/title&gt;
+    &lt;style&gt;
+        .menu-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; max-width: 1120px; margin: 30px auto; }
+        .food-card { flex: 1 1 240px; max-width: 265px; background: #fff; border-radius: 10px; padding: 16px; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;Square One Campus Cafe&lt;/h1&gt;&lt;/header&gt;
+    &lt;main class="menu-grid"&gt;&lt;div class="food-card"&gt;&lt;h3&gt;Crispy Paneer Burger&lt;/h3&gt;&lt;/div&gt;&lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171014.jpg" alt="Experiment 14 Output">
+        <div class="caption">Fig 14: Responsive CSS Flexbox Food Menu Catalogue (exp14.html)</div>
+    </div>
+</div>
+
+<!-- EXP 15 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 15</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To create a responsive multi-device news portal using viewport units (<code>vw</code>, <code>vh</code>), relative units (<code>rem</code>), breakpoints, and CSS <code>@media</code> queries.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Responsive Web Design adapts column layouts across desktop (&gt;992px: 3 columns), tablet (&le;992px: 2 columns), and smartphone (&le;600px: 1 column) viewports using CSS media queries.</p>
+    <div class="label-title">Source Code (exp15.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;The Campus Chronicle - Responsive News Portal&lt;/title&gt;
+    &lt;style&gt;
+        .news-card { width: calc(33.333% - 1rem); }
+        @media (max-width: 992px) { .news-card { width: calc(50% - 0.75rem); } }
+        @media (max-width: 600px) { .news-card { width: 100%; } }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;THE CAMPUS CHRONICLE&lt;/h1&gt;&lt;/header&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171102.jpg" alt="Experiment 15 Output">
+        <div class="caption">Fig 15: Multi-Device Responsive News Portal Output (exp15.html)</div>
+    </div>
+</div>
+
+<!-- EXP 16 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 16</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To develop a webpage applying pseudo-classes (<code>:hover</code>, <code>:focus</code>, <code>:nth-child</code>) and pseudo-elements (<code>::before</code>, <code>::after</code>) to insert decorative/functional content without modifying HTML.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Pseudo-classes target dynamic element states or structural positions, whereas <code>::before</code> and <code>::after</code> generate virtual inline elements via the CSS <code>content</code> property.</p>
+    <div class="label-title">Source Code (exp16.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;CSS Pseudo-Classes &amp; Pseudo-Elements&lt;/title&gt;
+    &lt;style&gt;
+        h1::before { content: "⚡ "; }
+        h1::after { content: " LIVE"; background: #dc2626; color: #fff; padding: 3px 8px; }
+        ul li:nth-child(odd) { background: #f8fafc; }
+        input:focus { background: #fef9c3; border: 2px solid #ca8a04; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;&lt;h1&gt;Tech Workshop Portal&lt;/h1&gt;&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171158.png" alt="Experiment 16 Output">
+        <div class="caption">Fig 16: CSS Pseudo-Classes &amp; Pseudo-Elements Output (exp16.html)</div>
+    </div>
+</div>
+
+<!-- EXP 17 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 17</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To develop an interactive showcase applying CSS3 2D transforms (<code>translateY</code>, <code>scale</code>, <code>rotate</code>), smooth transitions, and <code>@keyframes</code> animations.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">CSS3 hardware-accelerated transforms and transitions animate state changes smoothly, while <code>@keyframes</code> rules define continuous multi-stage animations.</p>
+    <div class="label-title">Source Code (exp17.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;CSS3 Transforms, Transitions &amp; Keyframe Animations&lt;/title&gt;
+    &lt;style&gt;
+        @keyframes pulseGlow { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+        .pulse-badge { animation: pulseGlow 2.4s infinite ease-in-out; }
+        .aero-card { transition: transform 0.4s ease; }
+        .aero-card:hover { transform: translateY(-10px) scale(1.03); }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;&lt;div class="pulse-badge"&gt;CSS3 MOTION &amp;amp; INTERACTION SHOWCASE&lt;/div&gt;&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171303.png" alt="Experiment 17 Output">
+        <div class="caption">Fig 17: CSS3 Transforms, Transitions &amp; Keyframe Animation Output (exp17.html)</div>
+    </div>
+</div>
+
+<!-- EXP 18 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 18</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To develop a responsive webpage layout using the Bootstrap 5 12-column Grid System and utility classes.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Bootstrap 5 uses a mobile-first flexbox grid built on <code>.container</code>, <code>.row</code>, and responsive column classes (<code>.col-12</code>, <code>.col-md-6</code>, <code>.col-lg-4</code>) paired with spacing and color utilities.</p>
+    <div class="label-title">Source Code (exp18.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Bootstrap 5.3 Grid System &amp; Utilities&lt;/title&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body class="bg-light"&gt;
+    &lt;header class="bg-dark text-white text-center py-4 mb-4"&gt;&lt;h1&gt;Bootstrap 5 Responsive 12-Column Grid&lt;/h1&gt;&lt;/header&gt;
+    &lt;main class="container"&gt;
+        &lt;div class="row g-4"&gt;
+            &lt;div class="col-12 col-md-6"&gt;&lt;div class="p-4 bg-white border rounded-3"&gt;Mobile-First Architecture&lt;/div&gt;&lt;/div&gt;
+            &lt;div class="col-12 col-md-6"&gt;&lt;div class="p-4 bg-white border rounded-3"&gt;Utility-First Styling&lt;/div&gt;&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171343.png" alt="Experiment 18 Output">
+        <div class="caption">Fig 18: Bootstrap 5 12-Column Grid &amp; Utilities Output (exp18.html)</div>
+    </div>
+</div>
+
+<!-- EXP 19 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 19</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To build a student portal interface using Bootstrap 5 Navbar, responsive collapse navigation, cards, forms, and buttons.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Bootstrap components such as <code>.navbar-expand-lg</code>, <code>.card</code>, <code>.form-control</code>, and <code>.btn</code> accelerate responsive UI assembly with built-in JavaScript collapse behavior.</p>
+    <div class="label-title">Source Code (exp19.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Chitkara Bootstrap 5 Student Portal&lt;/title&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body class="bg-light"&gt;
+    &lt;nav class="navbar navbar-expand-lg navbar-dark bg-danger"&gt;&lt;div class="container"&gt;&lt;a class="navbar-brand fw-bold"&gt;CHITKARA ERP&lt;/a&gt;&lt;/div&gt;&lt;/nav&gt;
+    &lt;main class="container my-4"&gt;&lt;div class="card"&gt;&lt;div class="card-body"&gt;&lt;h5&gt;Rudraksh Bansal (2610990438)&lt;/h5&gt;&lt;/div&gt;&lt;/div&gt;&lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171441.png" alt="Experiment 19 Output">
+        <div class="caption">Fig 19: Bootstrap 5 Student Portal Interface Output (exp19.html)</div>
+    </div>
+</div>
+
+<!-- EXP 20 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 20</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To identify and correct HTML5 and CSS3 layout alignment errors, broken hyperlinks, and syntax issues using Browser Developer Tools and W3C validation.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Chrome DevTools Elements &amp; Console panels detect unclosed tags, broken anchor fragment IDs, and invalid CSS properties, enabling standards-compliant W3C validation.</p>
+    <div class="label-title">Source Code (exp20.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Validated College Portal - Chitkara University&lt;/title&gt;
+    &lt;style&gt;
+        nav { display: flex; justify-content: center; gap: 24px; background: #1e293b; padding: 14px; }
+        .valid-badge { background: #dcfce7; color: #166534; padding: 6px 12px; font-weight: bold; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;Chitkara University — Department of CSE&lt;/h1&gt;&lt;/header&gt;
+    &lt;nav&gt;&lt;a href="#dept-info"&gt;Department Info&lt;/a&gt;&lt;a href="#audit-log"&gt;Debugging Log&lt;/a&gt;&lt;/nav&gt;
+    &lt;section id="dept-info"&gt;&lt;span class="valid-badge"&gt;&amp;#10004; W3C HTML5 &amp;amp; CSS3 Validation Passed (0 Errors)&lt;/span&gt;&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171537.png" alt="Experiment 20 Output">
+        <div class="caption">Fig 20: Debugged &amp; W3C Standards-Validated Webpage Output (exp20.html)</div>
+    </div>
+</div>
+
+<!-- EXP 21 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 21</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To test a media-heavy college event webpage across browsers/screen sizes and optimize images, CSS, and media resources to improve Core Web Vitals loading speed.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Performance optimization utilizes next-generation WebP imagery via <code>&lt;picture&gt;</code>, explicit <code>width</code>/<code>height</code> attributes for zero Cumulative Layout Shift (CLS), <code>loading="lazy"</code>, and minified critical CSS.</p>
+    <div class="label-title">Source Code (exp21.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;UTSAV 2026 - Performance Optimized Event Portal&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;UTSAV 2026 — Performance-Optimized College Event Webpage&lt;/h1&gt;&lt;/header&gt;
+    &lt;picture&gt;
+        &lt;source srcset="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?fm=webp&amp;w=800" type="image/webp"&gt;
+        &lt;img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800" alt="UTSAV 2026" width="800" height="450" loading="lazy"&gt;
+    &lt;/picture&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171658.jpg" alt="Experiment 21 Output">
+        <div class="caption">Fig 21: Performance-Optimized WebP &amp; Lighthouse Audit Output (exp21.html)</div>
+    </div>
+</div>
+
+<!-- EXP 22 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 22</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To configure a GitHub repository, upload static website files, and deploy a live HTTPS-enabled website on GitHub Pages.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">GitHub Pages serves static HTML5, CSS3, and asset files directly from a Git repository's <code>main</code> branch over HTTPS with automated CDN caching.</p>
+    <div class="label-title">Source Code (exp22.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;GitHub Pages Deployment - Rudraksh Bansal (2610990438)&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;Static Website Deployment on GitHub Pages&lt;/h1&gt;&lt;p&gt;Rudraksh Bansal | Roll No: 2610990438&lt;/p&gt;&lt;/header&gt;
+    &lt;main&gt;
+        &lt;p&gt;Live Production URL: https://rudraksh0438.github.io/iwt-portfolio-2610990438/&lt;/p&gt;
+        &lt;pre&gt;git init &amp;&amp; git branch -M main &amp;&amp; git add . &amp;&amp; git commit -m "Deploy" &amp;&amp; git push -u origin main&lt;/pre&gt;
+    &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171814.png" alt="Experiment 22 Output">
+        <div class="caption">Fig 22: GitHub Pages Repository &amp; Deployment Output (exp22.html)</div>
+    </div>
+</div>
+
+<!-- EXP 23 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 23</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To create a 5-page static website with clear navigation, consistent header and footer, semantic HTML5 structure, responsive CSS Grid/Flexbox, accessibility, and SEO metadata.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">Multipage website architecture maintains uniform branding, navigation landmarks, and footer metadata across five distinct views (Home, Academics, Projects, Campus Life, and Contact).</p>
+    <div class="label-title">Source Code (exp23.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Rudraksh Bansal | Multipage Academic &amp; Developer Website&lt;/title&gt;
+    &lt;meta name="description" content="5-page responsive academic website by Rudraksh Bansal (2610990438)."&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;&lt;h1&gt;RUDRAKSH BANSAL&lt;/h1&gt;&lt;nav&gt;1. Home | 2. Academics | 3. Projects | 4. Campus Life | 5. Contact&lt;/nav&gt;&lt;/header&gt;
+    &lt;main&gt;&lt;h2&gt;Welcome to My Multipage Academic &amp;amp; Tech Website&lt;/h2&gt;&lt;/main&gt;
+    &lt;footer&gt;&amp;copy; 2026 Rudraksh Bansal (2610990438) | Group: CSE (G8)&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 171853.png" alt="Experiment 23 Output">
+        <div class="caption">Fig 23: Multipage Academic &amp; Developer Website Output (exp23.html)</div>
+    </div>
+</div>
+
+<!-- EXP 24 -->
+<div class="page-break">
+    <div class="exp-header"><h3>Experiment No. 24 (Capstone Project)</h3><span class="exp-meta">Roll No: 2610990438 | CSE (G8)</span></div>
+    <div class="label-title">Aim:</div>
+    <p class="theory-text">To design, develop, and deploy a responsive, accessible, SEO-friendly, and visually consistent personal portfolio website using HTML5, CSS3, and Bootstrap 5 on GitHub Pages.</p>
+    <div class="label-title">Theory &amp; Methodology:</div>
+    <p class="theory-text">This capstone portfolio integrates semantic HTML5 landmarks, WCAG 2.1 AA skip links, Open Graph SEO metadata, Bootstrap 5 responsive grid/cards, interactive project filtering, dark/light theme switching, and HTTPS GitHub Pages hosting.</p>
+    <div class="label-title">Source Code (exp24.html / index.html):</div>
+    <pre class="code-block">&lt;!DOCTYPE html&gt;
+&lt;html lang="en" data-bs-theme="light"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Rudraksh Bansal | CSE Developer &amp; 3D Digital Artist Portfolio&lt;/title&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;a href="#main-content" class="skip-link"&gt;Skip to Main Content&lt;/a&gt;
+    &lt;nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top"&gt;&lt;div class="container"&gt;&lt;a class="navbar-brand fw-bold"&gt;RUDRAKSH.DEV&lt;/a&gt;&lt;/div&gt;&lt;/nav&gt;
+    &lt;header class="hero-banner"&gt;&lt;div class="container"&gt;&lt;h1&gt;Hi, I'm Rudraksh Bansal&lt;/h1&gt;&lt;/div&gt;&lt;/header&gt;
+    &lt;main id="main-content" class="container my-5"&gt;&lt;!-- About, Skills, Filterable Projects, GitHub Pages &amp; Contact --&gt;&lt;/main&gt;
+    &lt;footer class="bg-dark text-white text-center py-4"&gt;Rudraksh Bansal &amp;bull; Roll No: 2610990438 &amp;bull; Batch: CSE (G8)&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="label-title">Output:</div>
+    <div class="output-box">
+        <img src="Screenshot 2026-12-03 172240.jpg" alt="Experiment 24 Output Part 1">
+        <img src="Screenshot 2026-12-03 172258.png" alt="Experiment 24 Output Part 2">
+        <div class="caption">Fig 24 (a &amp; b): Capstone Personal Portfolio Output — Hero, Skills, Projects &amp; GitHub Pages Deployment (exp24.html)</div>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University - Student Registration Portal</title>
+</head>
+<body>
+    <header>
+        <h1>Chitkara University Student Registration Portal</h1>
+        <p>Academic Session 2026–2027 | ChalkERP Onboarding</p>
+    </header>
+
+    <form action="/register-student" method="post">
+        <fieldset>
+            <legend><strong>1. Student Identity &amp; Account Credentials</strong></legend>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" value="Rudraksh Bansal"><br><br>
+
+            <label for="rollno">University Roll Number:</label><br>
+            <input type="text" id="rollno" name="rollno" value="2610990438"><br><br>
+
+            <label for="email">Institutional Email:</label><br>
+            <input type="email" id="email" name="email" value="rudraksh0438.becse26@chitkara.edu.in"><br><br>
+
+            <label for="password">Create ERP Password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter strong password"><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male" checked>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend><strong>2. Academic Programme &amp; Co-Curricular Clubs</strong></legend>
+            <label for="course">Select Degree Programme:</label><br>
+            <select id="course" name="course">
+                <option value="BE-CSE" selected>B.E. Computer Science &amp; Engineering (Group G8)</option>
+                <option value="BE-AIML">B.E. CSE (AI &amp; Machine Learning)</option>
+                <option value="BE-ECE">B.E. Electronics &amp; Communication</option>
+                <option value="BCA">Bachelor of Computer Applications</option>
+            </select><br><br>
+
+            <label>Select Student Technical Societies:</label><br>
+            <input type="checkbox" id="web" name="clubs" value="WebDev" checked>
+            <label for="web">Web &amp; Open-Source Society</label><br>
+            <input type="checkbox" id="cp" name="clubs" value="CP">
+            <label for="cp">ACM Competitive Programming Chapter</label><br>
+            <input type="checkbox" id="design" name="clubs" value="3DDesign">
+            <label for="design">3D Graphics &amp; UI/UX Club</label>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend><strong>3. Residential / Hostel Details</strong></legend>
+            <label for="address">Campus Hostel / Permanent Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="45">Alfred Nobel-B Boys Hostel, Chitkara University, Rajpura, Punjab</textarea>
+        </fieldset>
+        <br>
+
+        <button type="submit">Register Student</button>
+        <button type="reset">Reset Form</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCAG 2.1 AA Accessible Student Portal - Chitkara University</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #111827;
+            background-color: #ffffff;
+            margin: 0;
+        }
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            background-color: #1d4ed8;
+            color: #ffffff;
+            padding: 10px 16px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .skip-link:focus {
+            position: static;
+            display: inline-block;
+            margin: 10px;
+        }
+        a:focus, button:focus, input:focus, textarea:focus {
+            outline: 3px solid #1d4ed8;
+            outline-offset: 2px;
+        }
+        header, nav, main, footer {
+            max-width: 860px;
+            margin: auto;
+            padding: 14px 20px;
+        }
+        header {
+            border-bottom: 2px solid #e5e7eb;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+        section {
+            margin-bottom: 24px;
+            padding: 16px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+        }
+        button {
+            background-color: #1d4ed8;
+            color: #ffffff;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Keyboard Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <header role="banner">
+        <h1>Chitkara University Accessible Student Portal</h1>
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600"
+             alt="Chitkara University main academic block and green campus square"
+             width="360" height="220">
+    </header>
+
+    <nav aria-label="Primary Portal Navigation">
+        <ul>
+            <li><a href="#student-info" accesskey="1">Student Identity</a></li>
+            <li><a href="#enrolled-courses" accesskey="2">Enrolled Courses</a></li>
+            <li><a href="#support-form" accesskey="3">Accessibility Support Form</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+        <section id="student-info" aria-labelledby="heading-identity">
+            <h2 id="heading-identity">Student Identity</h2>
+            <p>
+                <strong>Name:</strong> Rudraksh Bansal | 
+                <strong>Roll No:</strong> 2610990438 | 
+                <strong>Group:</strong> CSE (G8)
+            </p>
+        </section>
+
+        <section id="enrolled-courses" aria-labelledby="heading-courses">
+            <h2 id="heading-courses">Semester 1 Enrolled Courses</h2>
+            <ul>
+                <li>26CSE0106 — Introduction to Web Technologies</li>
+                <li>26CSE0101 — Structured Programming in C</li>
+                <li>26MAT0101 — Engineering Mathematics</li>
+            </ul>
+        </section>
+
+        <section id="support-form" aria-labelledby="heading-support">
+            <h2 id="heading-support">Academic Accessibility Support Request</h2>
+            <form aria-describedby="form-instructions"
+                  onsubmit="document.getElementById('aria-status').textContent='Support request received for Rudraksh Bansal.'; return false;">
+                <p id="form-instructions">All fields marked with an asterisk (*) are mandatory.</p>
+
+                <label for="acc-name">Full Name *</label><br>
+                <input type="text" id="acc-name" name="name" value="Rudraksh Bansal" required aria-required="true"><br><br>
+
+                <label for="acc-email">Institutional Email Address *</label><br>
+                <input type="email" id="acc-email" name="email" value="rudraksh0438.becse26@chitkara.edu.in" required aria-required="true"><br><br>
+
+                <label for="acc-msg">Describe Your Query *</label><br>
+                <textarea id="acc-msg" name="message" rows="4" cols="42" required aria-required="true" placeholder="Enter your accessibility or academic query..."></textarea><br><br>
+
+                <button type="submit">Submit Accessible Request</button>
+            </form>
+            <p id="aria-status" role="status" aria-live="polite">Accessibility status: Keyboard focus indicators and ARIA landmarks active.</p>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Chitkara University | Built in compliance with WCAG 2.1 Level AA</p>
+    </footer>
+</body>
+</html>

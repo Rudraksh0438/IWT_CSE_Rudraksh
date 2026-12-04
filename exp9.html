@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChalkERP Student Portal | Chitkara University</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            color: #1f2937;
+        }
+        header {
+            background-color: #c8102e;
+            color: #ffffff;
+            padding: 18px 28px;
+        }
+        nav {
+            background-color: #1e293b;
+            padding: 12px 28px;
+        }
+        nav a {
+            color: #f8fafc;
+            text-decoration: none;
+            margin-right: 22px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #fca5a5;
+            text-decoration: underline;
+        }
+        main {
+            max-width: 900px;
+            margin: 22px auto;
+            padding: 0 16px;
+        }
+        .status-banner {
+            background-color: #ecfdf5;
+            border-left: 5px solid #10b981;
+            padding: 12px 16px;
+            color: #065f46;
+            border-radius: 4px;
+            margin-bottom: 18px;
+        }
+        section {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 18px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f8fafc;
+        }
+        .btn-primary {
+            background-color: #c8102e;
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .btn-secondary {
+            background-color: #e2e8f0;
+            color: #1e293b;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+        .feedback-toast {
+            display: none;
+            margin-top: 12px;
+            padding: 10px 14px;
+            background-color: #eff6ff;
+            border: 1px solid #93c5fd;
+            color: #1e40af;
+            border-radius: 5px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara University Student Portal</h1>
+        <p>Welcome, Rudraksh Bansal | Roll No: 2610990438 | Group: CSE (G8)</p>
+    </header>
+
+    <nav>
+        <a href="#summary">Academic Profile</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#helpdesk">Student Helpdesk</a>
+    </nav>
+
+    <main>
+        <div class="status-banner">
+            <strong>Academic Status:</strong> Semester 1 examination form and IWT (26CSE0106) lab records are verified.
+        </div>
+
+        <section id="summary">
+            <h2>Student Profile Summary</h2>
+            <p><strong>Programme:</strong> B.E. Computer Science &amp; Engineering &nbsp;|&nbsp; <strong>Email:</strong> rudraksh0438.becse26@chitkara.edu.in</p>
+            <button type="button" class="btn-primary" onclick="alert('Admit Card downloaded!')">Download Admit Card</button>
+            <button type="button" class="btn-secondary" onclick="alert('Opening Semester 1 Date Sheet...')">View Date Sheet</button>
+        </section>
+
+        <section id="attendance">
+            <h2>Subject-Wise Attendance</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Subject Title</th>
+                        <th>Attendance</th>
+                        <th>Eligibility</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>26CSE0106</td>
+                        <td>Introduction to Web Technologies</td>
+                        <td>94%</td>
+                        <td>Eligible</td>
+                    </tr>
+                    <tr>
+                        <td>26CSE0101</td>
+                        <td>Structured Programming in C</td>
+                        <td>91%</td>
+                        <td>Eligible</td>
+                    </tr>
+                    <tr>
+                        <td>26MAT0101</td>
+                        <td>Engineering Mathematics</td>
+                        <td>89%</td>
+                        <td>Eligible</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="helpdesk">
+            <h2>Submit Portal Feedback</h2>
+            <form onsubmit="document.getElementById('toast').style.display='block'; return false;">
+                <label for="cat">Query Category:</label><br>
+                <select id="cat">
+                    <option>Web Lab Equipment</option>
+                    <option>Attendance Query</option>
+                    <option>Portal Usability</option>
+                </select><br><br>
+
+                <label for="msg">Feedback Description:</label><br>
+                <textarea id="msg" rows="3" cols="55" required placeholder="Describe your suggestion..."></textarea><br><br>
+
+                <button type="submit" class="btn-primary">Submit Ticket</button>
+            </form>
+            <div id="toast" class="feedback-toast">Ticket #CU-2026-438 submitted! Our academic team will respond shortly.</div>
+        </section>
+    </main>
+</body>
+</html>

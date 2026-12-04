@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Validated Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Portal (HTML5 Validation)</h1>
+
+    <form onsubmit="alert('All HTML5 validations passed! Form submitted.'); return false;">
+        <fieldset>
+            <legend><strong>Verified Student Onboarding</strong></legend>
+
+            <label for="sname">Full Name (Letters only, 3–40 chars):</label><br>
+            <input type="text" id="sname" name="sname" required minlength="3" maxlength="40"
+                   pattern="[A-Za-z ]+" title="Only letters and spaces allowed"
+                   placeholder="Rudraksh Bansal"><br><br>
+
+            <label for="sroll">University Roll No. (10 Digits):</label><br>
+            <input type="text" id="sroll" name="sroll" required pattern="[0-9]{10}"
+                   maxlength="10" title="Enter exact 10-digit roll number"
+                   placeholder="2610990438"><br><br>
+
+            <label for="semail">Institutional Email:</label><br>
+            <input type="email" id="semail" name="semail" required
+                   placeholder="rudraksh0438.becse26@chitkara.edu.in"><br><br>
+
+            <label for="spass">Password (Min 8 chars, Max 20 chars):</label><br>
+            <input type="password" id="spass" name="spass" required minlength="8" maxlength="20"
+                   placeholder="Min 8 characters"><br><br>
+
+            <label for="sphone">Mobile Number (10 Digits):</label><br>
+            <input type="tel" id="sphone" name="sphone" required pattern="[6-9][0-9]{9}"
+                   title="Enter a valid 10-digit Indian mobile number"
+                   placeholder="9876543210"><br><br>
+
+            <label for="sdob">Date of Birth (2004–2009):</label><br>
+            <input type="date" id="sdob" name="sdob" required min="2004-01-01" max="2009-12-31"><br><br>
+
+            <label for="smarks">12th Grade Percentage (50 – 100):</label><br>
+            <input type="number" id="smarks" name="smarks" required min="50" max="100" step="0.01"
+                   placeholder="88.50"><br><br>
+
+            <label for="github">GitHub Profile URL (Optional):</label><br>
+            <input type="url" id="github" name="github" placeholder="https://github.com/rudraksh0438"><br><br>
+
+            <input type="checkbox" id="declaration" name="declaration" required>
+            <label for="declaration">I certify that all entered academic records are accurate.</label><br><br>
+
+            <button type="submit">Validate &amp; Submit</button>
+            <button type="reset">Clear</button>
+        </fieldset>
+    </form>
+</body>
+</html>

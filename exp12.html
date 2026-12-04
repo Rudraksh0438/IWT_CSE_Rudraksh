@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors, Specificity &amp; Inheritance</title>
+    <style>
+        /* Inherited Properties */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #1e293b;
+            background-color: #eef2ff;
+            padding: 24px;
+            margin: 0;
+        }
+        /* Element Selector (Specificity: 0,0,1) */
+        p {
+            color: #475569;
+            font-size: 15px;
+        }
+        /* Class Selector (Specificity: 0,1,0) */
+        .bio-text {
+            color: #1d4ed8;
+            font-weight: 600;
+        }
+        /* ID Selector (Specificity: 1,0,0) - Overrides Class & Element */
+        #student-name {
+            color: #c8102e;
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 6px;
+        }
+        /* Child & Adjacent Sibling Combined Selectors */
+        .profile-card > h2 {
+            color: #312e81;
+            border-bottom: 2px solid #c7d2fe;
+            padding-bottom: 4px;
+        }
+        .skill-list li + li {
+            margin-top: 6px;
+        }
+        /* Attribute Selectors */
+        a[target="_blank"] {
+            color: #047857;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        input[type="email"] {
+            border: 2px solid #6366f1;
+            padding: 8px 12px;
+            border-radius: 5px;
+            width: 300px;
+        }
+        .profile-card {
+            background-color: #ffffff;
+            max-width: 660px;
+            margin: auto;
+            padding: 26px;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <h1 id="student-name" class="bio-text">Rudraksh Bansal</h1>
+        <p class="bio-text">Roll No: 2610990438 | Batch: 2026 | Group: CSE (G8)</p>
+        <p>This paragraph inherits <code>font-family</code> from <code>body</code> and uses the element selector color.</p>
+
+        <h2>Technical Competencies</h2>
+        <ul class="skill-list">
+            <li>HTML5 &amp; CSS3 Responsive Architecture</li>
+            <li>Structured Programming in C</li>
+            <li>3D Modeling &amp; Animation in Blender</li>
+        </ul>
+
+        <h2>Verification &amp; Contact</h2>
+        <p>Official Portal: <a href="https://www.chitkara.edu.in" target="_blank" rel="noopener">Chitkara University</a></p>
+        <input type="email" value="rudraksh0438.becse26@chitkara.edu.in" readonly>
+    </div>
+</body>
+</html>
